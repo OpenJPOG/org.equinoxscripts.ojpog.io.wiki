@@ -1,10 +1,16 @@
 # Common Data Formats
 **Null-terminated string**: ASCII string terminated with a zero-byte.
+
 **Fixed length string**: An ASCII string encoded in a fixed number of bytes.  Respect null termination.
+
 **Quaternion**: Four 32-bit floats laid out as X,Y,Z,W.
+
 **Matrix**: Sixteen 32-bit floats laid out in row-major order.
+
 **Vector3**: Three 32-bit floats laid out as X,Y,Z
+
 **Vector2**: Two 32-bit floats laid out as X,Y
+
 
 # Notes
 An offset of `~~` means assume tight packing; this element starts after the previous one.
