@@ -54,8 +54,8 @@ The node data block starts at the decrypted address from the scene block, and ex
 | Offset | Type | Meaning |
 | --: | -- | -- |
 | +0 | quaternion | Fallback rotation, used when the animation doesn't provide one |
-| +16 | matrix | Bind pose of the node |
-| +80 | matrix | Inverse of the bind pose of the node |
+| +16 | matrix | Bind pose of the node, in world space |
+| +80 | matrix | Inverse of the bind pose of the node, in world space |
 | +144 | byte | Length of the name string |
 | +145 | 15 byte fixed string | Node name |
 | +160 | int16 | ID of parent node, `-1` if no parent exists |
