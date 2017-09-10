@@ -139,7 +139,7 @@ The levels of detail block starts at the offset specified in the [header](#tmd-h
 |+0|vector3|Position|
 |+12|vector3|Normal|
 |+24|byte[4]|Each byte is a `boneWeight = value / 0xFF`|
-|+28|byte[4]|Each byte is a `boneID = value * 3`|
+|+28|byte[4]|Each byte is a `boneID = value / 3`|
 |+32|vector2|Texture Coordinate|
 
 # Toshi Keyframe Library (.TKL)
