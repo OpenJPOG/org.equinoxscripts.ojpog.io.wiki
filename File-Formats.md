@@ -113,7 +113,7 @@ The levels of detail block starts at the offset specified in the [header](#tmd-h
 |Offset|Type|Meaning|
 |--:|--|--|
 |+0|uint32|Number of meshes in this level|
-|+4|4 bytes|Unknown, zero for all but vents.  Maybe a float|
+|+4|32 bit float|Level of detail distance?|
 |+8|4x 32 bit float|Unknown|
 |+24|[mesh](#mesh-data)[numMesh]|Mesh Data|
 
