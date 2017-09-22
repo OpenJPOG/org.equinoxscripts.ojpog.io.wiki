@@ -78,8 +78,8 @@ Starting at a decrypted animation address from the animation pointer block read 
 | --: | -- | -- |
 | +0 | byte | Name length |
 | +1 | 15 byte fixed string | Animation Name |
-| +16 | uint32 | Unknown boolean |
-| +20 | uint32 | Unknown boolean |
+| +16 | uint32 | Composite animation (added on top of others) |
+| +20 | uint32 | Is sound played? |
 | +24 | uint32 | Unknown value |
 | +28 | 32 bit float | Duration in seconds |
 | +32 | uint32[numNodes] | Encrypted address for each node's channel in this animation.  Channel zero is for node zero. |
