@@ -65,7 +65,7 @@ The node data block starts at the decrypted address from the scene block, and ex
 | +144 | byte | Length of the name string |
 | +145 | 15 byte fixed string | Node name |
 | +160 | int16 | ID of parent node, `-1` if no parent exists |
-| +162 | uint16 | If non-zero this node can ignore updates. |
+| +162 | uint16 | If non-zero this node can ignore updates. Non-updated bones may only appear after all updated bones. |
 | +164 | vector3 | Fallback translation, used when the animation doesn't provide one |
 
 ## Animation Pointer Block
