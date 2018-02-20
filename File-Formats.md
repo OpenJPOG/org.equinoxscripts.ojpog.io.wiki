@@ -152,13 +152,14 @@ The levels of detail block starts at the offset specified in the [header](#tmd-h
 |Offset|Type|Meaning|
 |--:|--|--|
 |+0|4 byte fixed string|Must be "TPKL"|
-|+4|byte[4]|Unknown|
-|+8|uint32|Remaining bytes in file|
+|+4|byte[4]|Always empty|
+|+8|uint32|Remaining bytes in file (=bytes in LUT + 44)|
 |+12|6 byte fixed string|The name of this keyframe table/lookup table.|
 |+18|byte[10]|Unknown|
 |+28|uint32|Number of position values|
 |+32|uint32|Number of rotation values|
-|+36|byte[20]|Unknown|
+|+36|byte[16]|Unknown|
+|+52|uint32|Number of bytes in the LUT|
 |+56|vector3[numPosValues]|Position lookup table|
 |~~|quaternion[numRotValues]|Rotation lookup table|
 
